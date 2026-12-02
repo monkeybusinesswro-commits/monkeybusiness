@@ -831,6 +831,10 @@
         .sponsor-tier.silver-tier .sponsor-logo-card {width:min(100%,290px);border-color:#b8c0cc;}
         .sponsor-logo-card i {font-size:2.1rem;} .sponsor-logo-card span {font-size:.8rem;font-weight:600;}
         .sponsor-logo-card img {max-width:100%; max-height:96px; object-fit:contain;}
+        .sponsor-tier.bronze-tier .sponsor-logo-card {width:min(100%,240px);min-height:110px;border-color:#d7a27b;}
+        .sponsor-tier.bronze-tier .sponsor-logo-card img {max-height:76px;}
+        .sponsor-tier.silver-tier .sponsor-logo-card img {max-height:96px;}
+        @media(max-width:600px){.sponsor-tier.bronze-tier .sponsor-logo-card {width:100%;}}
         .sponsor-tier-note { font-size:.85rem; color:var(--text-muted); margin:1rem auto 0; }
         .sponsor-progress-panel { background:linear-gradient(135deg,#242424,#191919); border:1px solid #45402c; border-radius:18px; padding:2rem; margin:2.5rem auto; max-width:850px; }
         .sponsor-progress-top {display:flex; align-items:end; justify-content:space-between; gap:1rem; margin-bottom:1rem;}
@@ -1591,18 +1595,25 @@
 <div class="sponsor-kicker">Our Partners · WRO 2026</div>
 <!-- Τα λογότυπα διαβάζονται από τον φάκελο images/sponsors/. -->
 <div class="sponsor-tier gold-tier">
-<h3 class="sponsor-tier-label gold"><i aria-hidden="true" class="fa-solid fa-award"></i> Gold Sponsor</h3>
-<div class="sponsor-grid"><div class="sponsor-logo-card"><img alt="Σαμαράς — Gold Sponsor" loading="lazy" src="images/sponsors/samaras.png"/></div></div>
+<h3 class="sponsor-tier-label gold"><i aria-hidden="true" class="fa-solid fa-award"></i> Gold Sponsors</h3>
+<div class="sponsor-grid">
+<div class="sponsor-logo-card"><img alt="Σαμαράς και Συνεργάτες" loading="lazy" src="images/sponsors/samaras.png"/></div>
+<div class="sponsor-logo-card"><img alt="TITAN" loading="lazy" src="images/sponsors/titan.png"/></div>
+</div>
 </div>
 <div class="sponsor-tier silver-tier">
 <h3 class="sponsor-tier-label silver">Silver Sponsors</h3>
 <div class="sponsor-grid">
-<div class="sponsor-logo-card"><img alt="Makris — Silver Sponsor" loading="lazy" src="images/sponsors/makris.png"/></div>
+<div class="sponsor-logo-card"><img alt="Makris Travel" loading="lazy" src="images/sponsors/makris.png"/></div>
 </div>
 </div>
-<div class="sponsor-tier">
-<h3 class="sponsor-tier-label bronze">Community Supporters</h3>
-<p class="sponsor-tier-note">Ένας χώρος για τις τοπικές επιχειρήσεις και τους υποστηρικτές που θα συμμετάσχουν στην προσπάθειά μας.</p>
+<div class="sponsor-tier bronze-tier">
+<h3 class="sponsor-tier-label bronze">Bronze Sponsors</h3>
+<div class="sponsor-grid">
+<div class="sponsor-logo-card"><img alt="Palaplast" loading="lazy" src="images/sponsors/palaplast.png"/></div>
+<div class="sponsor-logo-card"><img alt="PROJEX ΙΚΕ" loading="lazy" src="images/sponsors/projex.png"/></div>
+<div class="sponsor-logo-card"><img alt="Cosmos Business Systems" loading="lazy" src="images/sponsors/cosmos.jpg"/></div>
+</div>
 </div>
 <div class="sponsor-progress-panel" id="funding-progress">
 <div class="sponsor-progress-top"><h3><i aria-hidden="true" class="fa-solid fa-chart-line" style="color:var(--accent-yellow)"></i> Η πορεία μας προς το Puerto Rico</h3><span class="sponsor-progress-percent" id="funding-percent">Σύντομα</span></div>
