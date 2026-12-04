@@ -1,0 +1,30 @@
+/* Sponsor visibility across MonkeyBusiness pages */
+.mb-home-partners {background:#151515;border-block:1px solid #333;padding:1.55rem 1rem;text-align:center;}
+.mb-home-partners h2,.mb-partners-heading {color:#ffc700;font-size:1rem;font-weight:700;letter-spacing:.045em;}
+.mb-partner-row {display:flex;flex-wrap:wrap;justify-content:center;align-items:center;gap:.65rem;max-width:1060px;margin:1rem auto;}
+.mb-partner-logo {box-sizing:border-box;display:flex;align-items:center;justify-content:center;background:#f8fafc;border:1px solid #d7a27b;border-radius:8px;width:112px;height:53px;padding:7px;}
+.mb-partner-logo img {display:block;max-width:100%;max-height:100%;width:auto;height:auto;object-fit:contain;}
+.mb-partner-logo.mb-gold {width:154px;height:70px;border-color:#ffc700;}
+.mb-partner-logo.mb-silver {width:132px;height:61px;border-color:#b8c0cc;}
+.mb-partner-link {display:inline-block;color:#ffc700;font-weight:650;font-size:.9rem;text-decoration:underline;text-underline-offset:.2em;}
+.mb-partner-link:hover,.mb-partners-heading:hover {color:#fff;}
+.mb-nav-sponsors {color:#ffc700!important;}
+.mb-sponsors-detail {scroll-margin-top:95px;}
+.mb-sponsors-detail .sponsor-logo-card {box-shadow:0 6px 18px #0003;}
+.mb-sponsors-detail .mb-sponsor-name {color:#343b46;font-size:.78rem;text-align:center;line-height:1.3;}
+.mb-news-partners {max-width:920px;margin:1.6rem auto;text-align:center;border:1px solid #403a29;border-radius:12px;padding:1.15rem 1.4rem;background:#ffc70008;}
+.mb-news-partners p {color:var(--text-muted,#bdbdbd);margin:0 0 .6rem;}
+.mb-footer-partners {max-width:850px;margin:0 auto 1.5rem;padding-bottom:1.25rem;border-bottom:1px solid #333;}
+.mb-footer-partners .mb-partner-logo {width:82px;height:38px;padding:5px;}
+.mb-footer-partners .mb-gold {width:106px;height:48px;}
+.mb-footer-partners .mb-silver {width:94px;height:43px;}
+@media (max-width:600px) {
+  .mb-home-partners {padding:1.15rem .65rem;}
+  .mb-home-partners .mb-partner-row {gap:.45rem;}
+  .mb-home-partners .mb-partner-logo {width:90px;height:46px;}
+  .mb-home-partners .mb-gold {width:132px;height:62px;}
+  .mb-home-partners .mb-silver {width:108px;height:52px;}
+  .mb-footer-partners .mb-partner-row {gap:.45rem;}
+  .mb-sponsors-detail {scroll-margin-top:76px;}
+}
+@media (min-width:1101px) and (max-width:1280px) {.nav-links {gap:.85rem!important;}}
