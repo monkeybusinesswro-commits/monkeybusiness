@@ -1208,7 +1208,7 @@
 <ul class="nav-links" id="nav-links">
 <li class="dropdown">
 <a href="index.html" style="display: flex; align-items: center; gap: 5px; cursor: pointer;">
-                        Αρχική Σελίδα <i class="fa-solid fa-chevron-down" style="font-size: 0.7rem;"></i>
+                        Αρχική <i class="fa-solid fa-chevron-down" style="font-size: 0.7rem;"></i>
 </a>
 <ul class="dropdown-content">
 <li><a href="index.html#about">Σχετικά</a></li>
@@ -1218,7 +1218,7 @@
 <li><a href="history.html">Ιστορικό</a></li>
 <li><a href="press.html" style="color: var(--accent-yellow);">Τύπος &amp; ΜΜΕ</a></li>
 <li><a href="mocs.html">Lego MOCs</a></li>
-<li><a class="mb-nav-sponsors" href="sponsors.html">Χορηγοί &amp; Συνεργάτες</a></li>
+<li><a class="mb-nav-sponsors" href="sponsors.html">Συνεργάτες</a></li>
 <li class="nav-socials" style="display: flex; gap: 1rem; align-items: center; margin-left: 1rem;">
 <a aria-label="Linktree" class="social-link" href="https://linktr.ee/monkeybusiness_wro" rel="noopener noreferrer" style="font-size: 1.2rem;" target="_blank" title="Linktree">
 <i class="fa-solid fa-link"></i>
@@ -1473,7 +1473,7 @@
 <a class="mb-partner-logo mb-bronze" href="sponsors.html#partner-palaplast" aria-label="Palaplast"><img src="images/sponsors/palaplast.png" alt="Palaplast" loading="lazy" decoding="async"></a>
 <a class="mb-partner-logo mb-bronze" href="sponsors.html#partner-projex" aria-label="PROJEX ΙΚΕ"><img src="images/sponsors/projex.png" alt="PROJEX ΙΚΕ" loading="lazy" decoding="async"></a>
 <a class="mb-partner-logo mb-bronze" href="sponsors.html#partner-cosmos" aria-label="Cosmos Business Systems"><img src="images/sponsors/cosmos.jpg" alt="Cosmos Business Systems" loading="lazy" decoding="async"></a>
-<a class="mb-partner-logo mb-travel" href="sponsors.html#partner-focus" aria-label="Focus Travel"><span class="mb-focus-name">Focus Travel</span></a></div>
+<a class="mb-partner-logo mb-travel" href="sponsors.html#partner-focus" aria-label="Focus Travel"><img src="images/sponsors/focus_travel.png" alt="Focus Travel" loading="lazy" decoding="async"></a></div>
 </div>
 
 <p>MonkeyBusiness Robotics Team © 2026</p>
@@ -1525,7 +1525,7 @@
 
         menu.querySelectorAll('a').forEach(function (link) {
             link.addEventListener('click', function () {
-                if (window.innerWidth <= 768) setMenu(false);
+                if (window.innerWidth <= 1100) setMenu(false);
             });
         });
 
@@ -1534,7 +1534,7 @@
         });
 
         window.addEventListener('resize', function () {
-            if (window.innerWidth > 768) setMenu(false);
+            if (window.innerWidth > 1100) setMenu(false);
         });
     })();
 </script>
