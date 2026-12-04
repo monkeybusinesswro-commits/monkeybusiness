@@ -101,3 +101,13 @@ header nav .language-switcher select {width:112px;max-width:112px;font-size:13px
  header nav .logo-text {font-size:.9rem!important;}
 }
 @media(max-width:385px){header nav .logo-text {display:none!important;}}
+
+/* Focus Travel's supplied square logo has substantial white margins.
+   Crop only its display viewport; retain the original PNG and proportions. */
+.mb-focus-crop {display:block;position:relative;overflow:hidden;flex-shrink:0;width:100%;aspect-ratio:3.75 / 1;}
+.mb-focus-crop > img {position:absolute;display:block;width:118%!important;height:auto!important;max-width:none!important;max-height:none!important;left:50%;top:50%;transform:translate(-50%,-42%);object-fit:contain;}
+.mb-partner-logo.mb-travel {background:#fff;}
+.travel-tier .sponsor-logo-card {background:#fff;}
+.travel-tier .sponsor-logo-card .mb-focus-crop {max-width:250px;}
+#partner-focus .mb-dialog-logo {width:min(270px,90%);height:auto;padding:12px;background:#fff;}
+#partner-focus .mb-dialog-logo .mb-focus-crop {max-width:246px;}
