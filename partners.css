@@ -28,3 +28,37 @@
   .mb-sponsors-detail {scroll-margin-top:76px;}
 }
 @media (min-width:1101px) and (max-width:1280px) {.nav-links {gap:.85rem!important;}}
+
+/* Dedicated partners page and accessible profiles */
+.mb-sponsors-page main {padding-top:96px;}
+.mb-sponsors-page .mb-sponsors-detail {padding-top:3rem;}
+.mb-sponsors-page .section-title {margin-bottom:1.8rem;}
+.mb-profile-instruction {color:var(--text-muted,#bbb);text-align:center;margin:0 auto 2rem;}
+.mb-partner-logo,.mb-profile-trigger {transition:transform .18s ease, box-shadow .18s ease;}
+.mb-partner-logo:hover,.mb-profile-trigger:hover {transform:translateY(-3px);box-shadow:0 6px 20px #0005;}
+.mb-partner-logo:focus-visible,.mb-profile-trigger:focus-visible,.mb-dialog-close button:focus-visible {outline:3px solid #ffc700;outline-offset:3px;}
+.mb-profile-trigger {cursor:pointer;}
+.mb-profile-more {color:#505962;font-size:.73rem!important;}
+.mb-focus-name {color:#263b4b;font-weight:800;text-align:center;line-height:1.2;font-size:1.05rem;}
+.mb-travel-label,.mb-tier-travel {color:#9ed2ef;}
+.mb-travel,.travel-tier .sponsor-logo-card {border-color:#9ed2ef!important;}
+.travel-tier .sponsor-logo-card {width:min(100%,290px);min-height:120px;}
+.travel-tier .mb-focus-name {font-size:1.65rem;}
+.mb-footer-partners .mb-focus-name {font-size:.77rem;}
+.mb-partner-dialog {position:fixed;inset:0;margin:auto;width:min(92vw,510px);max-height:85dvh;overflow:auto;background:#202020;color:#f5f5f5;border:1px solid #575757;border-radius:16px;padding:0;box-shadow:0 16px 70px #0009;}
+.mb-partner-dialog::backdrop {background:#000b;}
+.mb-dialog-inner {padding:2rem;position:relative;text-align:center;}
+.mb-dialog-close {position:absolute;top:.65rem;right:.7rem;}
+.mb-dialog-close button {background:#393939;border:0;border-radius:50%;width:36px;height:36px;color:white;font-size:1.5rem;cursor:pointer;}
+.mb-dialog-logo {background:#fafafa;border-radius:10px;width:210px;height:105px;margin:0 auto 1.15rem;display:flex;align-items:center;justify-content:center;padding:12px;}
+.mb-dialog-logo img {max-width:100%;max-height:100%;object-fit:contain;}
+.mb-dialog-logo .mb-focus-name {font-size:1.65rem;}
+.mb-dialog-tier {font-weight:700;margin:.4rem 0 1rem;}
+.mb-tier-gold {color:#ffc700;} .mb-tier-silver {color:#d0d7e0;} .mb-tier-bronze {color:#d7a27b;}
+.mb-dialog-inner h3 {margin:1.35rem 0 .45rem;color:#ffc700;}
+.mb-dialog-inner p {line-height:1.6;}
+.mb-dialog-inner .btn {margin-top:1.3rem;display:inline-flex;align-items:center;gap:.45rem;}
+.mb-nav-sponsors:not([aria-current="page"]) {color:inherit!important;}
+.mb-nav-sponsors:hover {color:#ffc700!important;}
+@media(max-width:600px){.mb-sponsors-page main{padding-top:76px}.mb-sponsors-page .mb-sponsors-detail{padding-top:2rem}.mb-dialog-inner{padding:1.5rem 1rem}.mb-home-partners .mb-travel{width:110px}.mb-dialog-logo{max-width:72%;}}
+@media(min-width:769px) and (max-width:1280px){.nav-links{gap:.7rem!important}.mb-nav-sponsors{font-size:.85rem;white-space:nowrap;}}
