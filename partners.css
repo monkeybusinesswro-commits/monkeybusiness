@@ -111,3 +111,10 @@ header nav .language-switcher select {width:112px;max-width:112px;font-size:13px
 .travel-tier .sponsor-logo-card .mb-focus-crop {max-width:250px;}
 #partner-focus .mb-dialog-logo {width:min(270px,90%);height:auto;padding:12px;background:#fff;}
 #partner-focus .mb-dialog-logo .mb-focus-crop {max-width:246px;}
+
+/* Samaras: compensate for vertical transparent padding without altering the source logo. */
+.mb-partner-logo:has(> img[src$="/samaras.png"]) {padding:4px;overflow:hidden;}
+.mb-partner-logo > img[src$="/samaras.png"] {width:100%;height:auto;max-height:none;max-width:100%;}
+#card-samaras > img[src$="/samaras.png"] {width:100%;height:auto;max-height:none;clip-path:inset(35% 0 35% 0);margin-block:clamp(-57px,-4vw,-20px);}
+#partner-samaras .mb-dialog-logo {width:min(300px,90%);overflow:hidden;padding:7px;}
+#partner-samaras .mb-dialog-logo img {width:100%;height:auto;max-height:none;max-width:100%;}
