@@ -157,3 +157,36 @@ header nav .language-switcher select {width:112px;max-width:112px;font-size:13px
   .mb-sponsors-detail .sponsor-tier.gold-tier .sponsor-logo-card {width:100%;}
   .mb-home-partners .mb-partner-logo > .mb-crop-kosmocar {width:min(100%,48px);}
 }
+
+/* Larger visual footprint for the three requested logos.
+   Keep a common logo/label baseline and never crop actual artwork. */
+.mb-sponsors-detail .sponsor-showcase {max-width:1120px;}
+.mb-sponsors-detail .sponsor-tier .sponsor-logo-card {grid-template-rows:124px minmax(2.6em,auto);}
+.mb-sponsors-detail .mb-card-logo {height:124px;}
+.mb-sponsors-detail .sponsor-tier.gold-tier #card-samaras {width:min(100%,440px);padding-inline:7px;}
+.mb-sponsors-detail #card-samaras .mb-crop-samaras {width:100%;aspect-ratio:6.7 / 1;}
+.mb-sponsors-detail #card-samaras .mb-crop-samaras > img {width:100%!important;}
+.mb-sponsors-detail .sponsor-tier.bronze-tier #card-palaplast {width:min(100%,300px);padding-inline:8px;}
+.mb-sponsors-detail #card-palaplast .mb-card-logo > img {width:100%;height:auto;max-height:124px;object-fit:contain;}
+.mb-sponsors-detail #card-kosmocar .mb-crop-kosmocar {width:min(100%,164px);aspect-ratio:1.32 / 1;}
+/* Compact displays need a wider frame for wordmarks, not stretched artwork. */
+.mb-home-partners .mb-partner-row {max-width:1200px;}
+.mb-home-partners .mb-partner-logo:has(> .mb-crop-samaras) {width:202px;}
+.mb-home-partners .mb-partner-logo:has(> img[src$="/palaplast.png"]) {width:156px;padding:4px;}
+.mb-home-partners .mb-partner-logo:has(> .mb-crop-kosmocar) {height:65px;}
+.mb-home-partners .mb-partner-logo > .mb-crop-kosmocar {width:min(100%,74px);}
+.mb-footer-partners .mb-partner-logo:has(> .mb-crop-samaras) {width:138px;}
+.mb-footer-partners .mb-partner-logo:has(> img[src$="/palaplast.png"]) {width:114px;padding:3px;}
+.mb-footer-partners .mb-partner-logo:has(> .mb-crop-kosmocar) {height:46px;}
+.mb-footer-partners .mb-partner-logo > .mb-crop-kosmocar {width:min(100%,51px);}
+#partner-samaras .mb-dialog-logo {width:min(390px,96%);max-width:96%;}
+#partner-kosmocar .mb-dialog-logo {width:min(260px,90%);max-width:90%;}
+#partner-kosmocar .mb-dialog-logo .mb-crop-kosmocar {width:min(100%,220px);}
+#partner-palaplast .mb-dialog-logo {width:min(350px,94%);max-width:94%;height:auto;min-height:85px;padding:8px;}
+#partner-palaplast .mb-dialog-logo img {width:100%;height:auto;max-height:none;}
+@media(max-width:600px) {
+ .mb-sponsors-detail .sponsor-tier.gold-tier #card-samaras,
+ .mb-sponsors-detail .sponsor-tier.bronze-tier #card-palaplast {width:100%;}
+ .mb-home-partners .mb-partner-logo:has(> .mb-crop-samaras) {width:174px;}
+ .mb-home-partners .mb-partner-logo:has(> img[src$="/palaplast.png"]) {width:130px;}
+}
